@@ -1,0 +1,11 @@
+@"
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+"@ | Out-File -FilePath .gitignore -Encoding utf8
